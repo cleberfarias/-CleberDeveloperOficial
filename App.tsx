@@ -134,7 +134,7 @@ const App: React.FC = () => {
         <section className="py-20 bg-white/5 border-y border-white/5">
           <div className="max-w-7xl mx-auto px-6 overflow-hidden">
             <div className="flex flex-wrap justify-center md:justify-between items-center gap-12 grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-700">
-              <span className="text-2xl font-black tracking-tighter">A MAISNDICADA</span>
+              <span className="text-2xl font-black tracking-tighter">A MAIS INDICADA</span>
               <span className="text-2xl font-black tracking-tighter">CHATGURU</span>
               <span className="text-2xl font-black tracking-tighter">FFLIP</span>
               <span className="text-2xl font-black tracking-tighter">DOCTORASSISTANT IA</span>
